@@ -1,5 +1,16 @@
 # Änderungsprotokoll
 
+## 2026-12-29 – E-Mail-Anbieter in der Datenschutzerklärung
+
+### Was geändert wurde
+
+- `src/content.mjs` (Seite `/datenschutz/`, `dist/` neu gebaut): mailbox.org als Anbieter des E-Mail-Postfachs genannt, Stand 29.12.2026.
+
+### Warum
+
+- Die Datenschutz-Grundverordnung verlangt, die Empfänger personenbezogener Daten zu nennen (Art. 13 Abs. 1 lit. e).
+- Änderung mit KI-Unterstützung (Claude) erstellt.
+
 ## 2026-11-16 – Hinweis „im Aufbau“
 
 ### Was geändert wurde
